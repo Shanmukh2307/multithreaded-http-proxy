@@ -1,0 +1,44 @@
+# Compiled object files and libraries
+*.o
+*.lo
+*.la
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Executables and build outputs
+*.out
+*.exe
+*.app
+proxy
+
+# Common build directories
+/build/
+/bin/
+/dist/
+/Debug/
+/Release/
+
+# Logs and debug artifacts
+*.log
+core
+*.core
+.gdb_history
+
+# Editor/OS files
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Tags/Indexes
+TAGS
+tags
